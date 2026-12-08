@@ -103,7 +103,7 @@ The integrity test checks whether modifications to the ciphertext or authenticat
 1. أحمد سمير عبدالجواد محمد
 2. احمد عبدالخالق عبدالرحمن
 3. احمد محمد زكريا
-4. مصطفى محمد
+4. مصطفى محمود مصطفى محمد
 
 ## 🎓 Supervision
 

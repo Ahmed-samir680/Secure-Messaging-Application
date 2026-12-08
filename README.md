@@ -107,8 +107,8 @@ The integrity test checks whether modifications to the ciphertext or authenticat
 
 ## 🎓 Supervision
 
-- الأستاذ الدكتور عبدالله جمال
-- المهندسة هند سعيد
+- الأستاذ الدكتور:-عبدالله جمال
+- البشمهندسة:-هند سعيد
 
 ---
 
